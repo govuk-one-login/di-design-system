@@ -38,7 +38,7 @@
   "devDependencies": {
     "@commitlint/cli": "^20.5.0",
     "@commitlint/config-conventional": "^20.5.0",
-    "@playwright/test": "^1.58.2",
+    "@playwright/test": "^1.65.2",
     "@types/node": "^25.3.3",
     "husky": "^8.0.0"
   }
