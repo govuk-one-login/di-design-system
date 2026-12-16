@@ -1,7 +1,6 @@
 ---
 layout: guidance
 title: A to Z style guide for GOV.UK One Login
-description: Style points specific to GOV.UK One Login that are not covered by the central GOV.UK style guide.
 ---
 
 This style guide is for GOV.UK One Login content on the web and in mobile apps.
