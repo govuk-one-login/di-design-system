@@ -3,14 +3,12 @@ layout: guidance
 title: A to Z style guide for GOV.UK One Login
 ---
 
-This style guide is for GOV.UK One Login content on the web and in mobile apps.
+This style guide is for:
 
-This means both:
-
-- content in the GOV.UK One Login service
+- content in the GOV.UK One Login service, whether web or mobile app
 - anywhere that we talk about GOV.UK One Login
 
-Remember to also use the [GOV.UK style guide](https://www.gov.uk/guidance/style-guide/a-to-z-of-gov-uk-style) for all your general style and plain English needs.
+For general style points use the [GOV.UK style guide](https://www.gov.uk/guidance/style-guide/a-to-z-of-gov-uk-style).
 
 This guide also includes a list of [words to avoid](#words-to-avoid).
 
@@ -30,19 +28,13 @@ Do not use authenticate or authentication, see sign in.
 
 ## B
 
-### biometric
-
-Use passport with a biometric chip when referring to non-UK passports with an embedded microchip.
-
-All UK passports have a biometric chip, so just say UK passport for those.
-
-For biometric when it relates to a UK residence card or permit, see entries under 'U'.
-
 ### biometrics
 
-One way an app user can prove it's really them when they sign in. For example: 'Unlock the app with biometrics'. Or 'Use biometrics to unlock the app'. Do not refer to giving permission.
+Use for Android in instances like ‘Unlock the app with biometrics’ or ‘Use biometrics to unlock the app’. Do not refer to giving permission. 
 
-If there's space, define biometrics as 'your face, fingerprint or iris'. Because on Android phones you can have more than one type of biometrics enabled.
+If there's space, define biometrics as ‘your face, fingerprint or iris’. Because on Android phones you can have more than one type of biometrics enabled. 
+ 
+See Face ID and Touch ID for iOS style. 
 
 [Back to top](#a-to-z)
 
@@ -50,13 +42,19 @@ If there's space, define biometrics as 'your face, fingerprint or iris'. Because
 
 ## C
 
+### check
+
+GOV.UK One Login or a third party checks specific information about a user. For example, ‘We need to check your details’. 
+
+Not the same as confirming someone’s identity. Not something users do (see prove). 
+
 ### confirm identity
 
-When someone or something is confirming the identity of someone else. For example, a referee needs to confirm someone's identity. Or GOV.UK One Login can confirm someone's identity to a government service.
+GOV.UK One Login confirms someone’s identity. Most often used when there is a problem. For example, ‘We were not able to confirm your identity’. 
+ 
+A user does not confirm their identity; they prove their identity. See prove. 
 
-When describing the outcome of this say confirmed, not checked. For example, 'Your identity has been confirmed'.
-
-Do not use prove in this context.
+Do not use check in this context. See entry for check.
 
 [Back to top](#a-to-z)
 
@@ -66,7 +64,7 @@ Do not use prove in this context.
 
 ### document, digital document
 
-The thing a user saves in their wallet. Do not use credential. Document is plain, commonly used and easy to understand.
+The thing a user saves in their GOV.UK Wallet. Do not use credential. Document is plain, commonly used and easy to understand.
 
 Use digital, not mobile, as an adjective when making a distinction with a document's physical counterpart. For example:
 
@@ -82,13 +80,13 @@ Verbs are add, save, remove and view, so:
 
 ### driving licences
 
-When talking about a physical driving licence, include the country (or issuing authority) at the front. If it's helpful in your context, also include photocard.
+When talking about a physical driving licence, include the country (or issuing authority) at the front. If it's helpful in your context, also include 'photocard'.
 
 So, UK driving licence, UK photocard driving licence, European Union (EU) driving licence or European Union (EU) photocard driving licence.
 
 If you need to explain the term photocard, explain it like this: 'This must be a plastic photocard, not a paper or handwritten licence.'
 
-For the digital one that is in the wallet, use digital driving licence.
+For the digital one that is in the wallet, use digital driving licence. (This can only ever be a UK one, so we do not need to say UK here.) 
 
 [Back to top](#a-to-z)
 
@@ -110,11 +108,13 @@ In the body of the email, repeat the Welsh subject line as an H2.
 
 ### error messages
 
-Follow [Design System guidance for error messages](https://design-system.service.gov.uk/components/error-message/) including error message templates.
+Follow the [GOV.UK Design System guidance for error messages](https://design-system.service.gov.uk/components/error-message/) including templates.
 
-Do not use a personal pronoun (your) or article (the, a) in a GOV.UK One Login error message, unless it sounds odd without it.
+For error messages about what a user has entered in a text field, say must or must not when referring to what the user needs to enter instead. For example, ‘Street name must be 30 characters or less’. 
 
-For example, 'Sort code must be 6 characters', not 'Your sort code must be 6 characters'. This front loads the thing that is causing the error.
+It’s OK to use cannot if it’s about a system requirement, such as ‘You cannot have more than one driving licence in your wallet’. 
+
+Do not use a personal pronoun (your) or article (the, a) in errors like this unless it sounds odd without. This front loads the thing that is causing the error. So ‘Sort code must be 6 characters’, not ‘Your sort code must be 6 characters’. 
 
 [Back to top](#a-to-z)
 
@@ -124,7 +124,9 @@ For example, 'Sort code must be 6 characters', not 'Your sort code must be 6 cha
 
 ### FaceID (iOS only)
 
-For iOS say FaceID, not 'your face' or similar. See biometrics for Android style.
+For iOS say FaceID, not 'your face' or similar. The verbs to go with it are use and allow, as in ‘use Face ID to sign in’ or ‘allow Face ID’. Do not refer to giving permission.
+
+See biometrics for Android style.
 
 [Back to top](#a-to-z)
 
@@ -144,18 +146,19 @@ Avoid mentioning the older GOV.UK ID Check app unless you need to give guidance 
 
 Always use the definite article and the full name. Do not capitalise the first letter of app.
 
-If you need to explain what it is for, say, 'The GOV.UK ID Check app is for proving your identity when you:
-
-- access some HMRC services with Government Gateway
-- need to change how you get security codes to sign in to your GOV.UK One Login'
-
-Say 'Link the GOV.UK ID Check app to the website'. Do not say 'Link ID Check to the website'.
+If you need to explain what it is for, say, ‘The GOV.UK ID Check app is for proving your identity when you need to change how you get security codes to sign in to your GOV.UK One Login’.
 
 ### the GOV.UK One Login app
 
-We say the GOV.UK One Login app, not GOV.UK One Login app. Always with the definite article and the full name. Do not capitalise the first letter of app. For example, 'Use the GOV.UK One Login app to prove your identity'.
+We say the GOV.UK One Login app, not GOV.UK One Login app. Always with the definite article and the full name. Do not capitalise the first letter of app. 
 
-Never things like 'Download GOV.UK One Login from the app store'.
+For example, ‘Use the GOV.UK One Login app to prove your identity’. 
+
+Never skip the word app. We say 'Download the GOV.UK One Login app’ but not: ‘Download GOV.UK One Login’. 
+
+### GOV.UK Wallet
+
+[to come]
 
 ### government service
 
@@ -181,7 +184,7 @@ We say information rather than data. It's plainer and less scary.
 
 Your information, your details or your personal information for things like a user's name or address.
 
-This also applies to the GOV.UK One Login app when we talk about deleting information, not deleting data or details. So: '[Completing this action] will delete the information in your GOV.UK One Login app.'
+This also applies to the GOV.UK One Login app when we talk about deleting information, not deleting data or details. So: ‘If you sign out, the information saved in your app will be deleted’.
 
 Only use data if you're talking about how the user uses a service, like behaviour you track through Google Analytics.
 
@@ -230,6 +233,12 @@ Only use data if you're talking about how the user uses a service, like behaviou
 ### passcode
 
 Use for iOS only. For Android use PIN or pattern.
+
+### passport with a biometric chip
+
+Say passport with a biometric chip when referring to non-UK passports with an embedded microchip.
+
+All UK passports have a biometric chip so just say UK passport for those, without mentioning the biometric chip.
 
 ### photo ID
 
@@ -315,7 +324,11 @@ Not SMS.
 
 ### TouchID
 
-Use for iOS only. Don't say fingerprint if it's iOS. See biometrics for Android style.
+Use for iOS only. Don't say fingerprint if it's iOS.
+
+The verbs to go with it are use and allow, as in ‘use Touch ID to sign in’ or ‘allow Touch ID’. 
+
+See biometrics for Android style.
 
 [Back to top](#a-to-z)
 
@@ -323,21 +336,9 @@ Use for iOS only. Don't say fingerprint if it's iOS. See biometrics for Android 
 
 ## U
 
-### UK Biometric residence card (BRC)
-
-Not UK residence card or EEA biometric residence card. We include UK in the full name because other countries also issue residence cards. Use BRC in subsequent mentions.
-
-### UK biometric residence permit (BRP)
-
-Use BRP in subsequent mentions. We include UK in the full name because other countries also issue residence permits.
-
 ### UK digital identity and attributes trust framework
 
 A set of rules and standards for all organisations participating in the [UK digital identity and attributes trust framework](https://www.gov.uk/government/publications/uk-digital-identity-and-attributes-trust-framework).
-
-### UK Frontier Worker permit (FWP)
-
-Use FWP in subsequent mentions. We include FWP in the full name because other countries also issue work permits.
 
 [Back to top](#a-to-z)
 
@@ -379,10 +380,9 @@ Plain English is mandatory for all of GOV.UK and GOV.UK One Login so avoid using
 
 - attribute (as in a piece of information), instead talk about the thing itself, for example 'we need to know what your bank account number is'
 - attribute provider, instead just name who you will be checking the user's information with or say 'another organisation' where appropriate
-- credential, use document for the thing a user saves in their wallet
+- credential, use document for the thing a user saves in their wallet, and use sign in details if it’s about signing in or authenticating
 - knowledge based verification questions or KBVs, instead talk about 'answering security questions that only you should know the answers to'
 - relying party, instead talk about the 'service' or 'government service'
 - verify, instead talk about proving your identity or confirming someone else's identity
-- vouching, instead talk about asking a 'referee' to help confirm your identity
 
 [Back to top](#a-to-z)
